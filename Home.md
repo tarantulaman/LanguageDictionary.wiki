@@ -6,25 +6,15 @@
 
 #### Important
 
-1. Debemos tener instalado "pip 3" de "python 3", de acuerdo al sistema
-   operativo donde nos encontremos
+1. To build this project we must have Python 3.8 installed.
 
-2. Debemos tener instalado "pipenv" de "python 3", de acuerdo al sistema
-   operativo donde nos encontremos
+2. We must have installed "pip 3" of "python 3", according to the operating system where we are. 
+
+3. We must have installed "pipenv" of "python 3", according to the operating system where we are. 
    
-3. El archivo "Pipfile"  es un archivo que contine informacion de nuestro 
-   proyecto como el nombre, los paquetes que necesita para funcionar, etc
-   lo incluimos en nuestro proyecto porque no pesa mucho, pero la recomendacion
-   es borralo en instalo desde cero para ver como crear este archivo
+4. This project is created with the ORM SQAlchemy
 
-4. No existe un script de base de datos, antes de ejecutar la aplicacion
-   ya que directamente las tablas las creamos desde el codigo
-
-5. Debemos tener instalado "Tkinter" de "python 3", de acuerdo al sistema
-   operativo donde nos encontremos
-
-6. Para iniciar nuestro proyecto ejecutamos los comandos de la seccion
-   **[COMANDOS USADOS](#COMANDOS-USADOS)**
+6. To start our project we execute the commands in section **[Commands used](#Commands-used)**
 
 ---
 
@@ -69,7 +59,7 @@ pipenv install py2app
 python src/app.py
 ```
 
-#### COMANDOS PARA CREAR EL ICONO EN MAC
+#### Commands to create icon in MacOS
 
 1. Creamos el ejcutable para contruir nuestra aplicacion con "py2applet"
 
