@@ -1,13 +1,10 @@
-#### TABLE OF CONTENTS:
----
-
-- [IMPORTANTE](#IMPORTANTE)
-- [COMANDOS USADOS](#COMANDOS-USADOS)
-- [COMANDOS PARA CREAR EL ICONO EN MAC](#COMANDOS-PARA-CREAR-EL-ICONO-EN-MAC)
+- [Important](#Important)
+- [Commands used](#Commands-used)
+- [Commands to create icon in MacOS](#Commands-to-create-icon-in-MacOS)
 
 ---
 
-#### IMPORTANTE
+#### Important
 
 1. Debemos tener instalado "pip 3" de "python 3", de acuerdo al sistema
    operativo donde nos encontremos
@@ -31,7 +28,7 @@
 
 ---
 
-#### COMANDOS USADOS
+#### Commands used
 
 1. Los siguientes comandos los vamos a ejecutar dentro de la carpeta de
    nuestro proyecto
