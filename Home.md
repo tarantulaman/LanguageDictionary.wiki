@@ -38,19 +38,19 @@ pipenv shell
 * *Also if we exit our virtual environment we can to re-activate it with the previous command*.
 
 
-3. Instalamos el modulo SQAlchemy
+3. Installing the SQAlchemy module
 
 ```
 pipenv install sqlalchemy
 ```
 
-4. Instalamos el modulo de py2app
+4. Installing the py2app module
 
 ```
 pipenv install py2app
 ```
 
-5. Iniciamos nuestra aplicacion
+5. We start the application
 
 ```
 python src/app.py
@@ -58,19 +58,19 @@ python src/app.py
 
 #### Commands to create icon in MacOS
 
-1. Creamos el ejcutable para contruir nuestra aplicacion con "py2applet"
+1. We create the executable to build our application with **py2applet**.
 
 ```
 py2applet --make-setup LanguageDictionary.py resources/language-dictionary.icns
 ```
 
-2. Construimos nuestra aplicacion, para que cree nuestro archivo .app
+2. We build the application, so that it creates the .app file
 
 ```
 python setup.py py2app
 ```
 
-3. Copiamos el contenido del codigo faltante siguiendo los siguientes pasos
+3. Copy the contents of the missing code by following these steps
 
 ```
 a. Entramos a la carpeta "dist"
