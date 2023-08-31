@@ -27,7 +27,7 @@
 ```
 pipenv shell
 ```
-* If pipenv has been activated, it should show us as follows
+* *If pipenv has been activated, it should show us as follows
    the path to our project and it will create a file called **Pipfile***.
 
 
