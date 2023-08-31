@@ -20,18 +20,16 @@
 
 #### Commands used
 
-1. Los siguientes comandos los vamos a ejecutar dentro de la carpeta de
-   nuestro proyecto
+1. We are going to execute the following commands inside the folder of our project
 
-2. Creamos y activamos nuestro entorno de **pipenv**, dentro del directorio
-   de nuestro proyecto mediante el siguiente comando
+2. We create and activate our **pipenv** environment, inside the directory directory of our project using the following command
 
 ```
 pipenv shell
 ```
-* *Si se ha activado pipenv, debera mostrarnos de la siguiente
-   manera la ruta de nuestro proyecto y se creara un archivo
-  llamado **Pipfile***
+* If pipenv has been activated, it should show us as follows
+   the path to our project and it will create a file called **Pipfile***.
+
 
 ```
 (nombre_del_proyecto) $
