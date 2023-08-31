@@ -73,7 +73,7 @@ python setup.py py2app
 3. Copy the contents of the missing code by following these steps
 
 ```
-a. Entramos a la carpeta "dist"
-b. En la aplicacion creada damos clic en "Mostrar el contenido del paquete"
-c. Copiamos la carpeta "src", en dentro de "/Contents/Resources"
+a. Enter the "dist" folder
+b. In the created application we click on "Show package contents"
+c. Copy the "src" folder, inside "/Contents/Resources"
 ```
