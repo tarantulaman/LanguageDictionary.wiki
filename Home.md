@@ -32,11 +32,10 @@ pipenv shell
 
 
 ```
-(nombre_del_proyecto) $
+(project_name)$
 ```
 
-* *Tambien si nos salimos de nuestro entorno virtual podemos 
-   volver a activarlo con el comando anterior*
+* *Also if we exit our virtual environment we can to re-activate it with the previous command*.
 
 
 3. Instalamos el modulo SQAlchemy
